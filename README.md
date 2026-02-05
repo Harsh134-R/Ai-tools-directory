@@ -1,36 +1,109 @@
-This is a [Next.js](https://nextjs.org) project bootstrapped with [`create-next-app`](https://nextjs.org/docs/app/api-reference/cli/create-next-app).
+# AI Tools Directory
 
-## Getting Started
+A modern, SEO-ready AI tools directory built with Next.js App Router and Tailwind CSS.  
+The project showcases programmatic page generation, static site generation, filtering, and clean UI design.
 
-First, run the development server:
+---
+
+## 🚀 Live Demo
+https://your-project.vercel.app
+
+---
+
+## 📂 Dataset
+
+**Type:** AI Tools Catalog  
+**Source:**
+- There’s An AI For That
+- Product Hunt (AI category)
+- Manually curated & cleaned using AI tools
+
+Each tool includes:
+- Name
+- Category
+- Pricing model
+- Description
+- Website
+- Tags
+
+Data is stored as a static JSON file (`data/tools.json`).
+
+---
+
+## 🛠 Tech Stack
+
+- **Next.js 14+ (App Router)**
+- **TypeScript**
+- **Tailwind CSS v4**
+- **next-themes** (dark mode)
+- **Static Generation + ISR**
+- **Vercel** (deployment)
+
+No backend or database is used.
+
+---
+
+## 🎨 Design Inspiration
+
+- SaaS directory layouts from **Dribbble**
+- Clean, minimal UI inspired by modern product directories  
+- Focus on readability, spacing, and usability (not pixel-perfect copying)
+
+---
+
+## 🔍 Features
+
+- Home page describing the dataset
+- AI tools listing with:
+  - Search
+  - Category filter
+  - Pricing filter
+- Programmatic detail pages for each tool
+- Category-based pages (e.g. Writing, Design, Coding)
+- Dark mode toggle
+- SEO metadata per page
+- Auto-generated sitemap
+- Fully responsive design
+
+---
+
+## 🤖 AI Tools Used
+
+AI tools were intentionally used to speed up development:
+
+### Example prompts:
+1. _"Generate a JSON dataset of 30 AI tools with categories, pricing, and descriptions."_
+2. _"Create a clean Tailwind CSS card layout for a SaaS directory."_
+3. _"Refactor Next.js App Router pages for static generation and SEO."_
+
+AI was used as an accelerator, not a replacement for understanding.
+
+---
+
+## 🧠 What I’d Improve With 2 More Days
+
+- Advanced sorting (popularity, newest)
+- Tag-based browsing
+- Tool submission form
+- Analytics (page views per tool)
+- Better accessibility polish
+
+---
+
+## 🎥 Loom Walkthrough
+
+A short Loom video explaining:
+- Project structure
+- Dataset approach
+- Programmatic routing
+- SEO and sitemap setup
+
+(Submitted along with this repository)
+
+---
+
+## 📦 Setup Locally
 
 ```bash
+npm install
 npm run dev
-# or
-yarn dev
-# or
-pnpm dev
-# or
-bun dev
-```
-
-Open [http://localhost:3000](http://localhost:3000) with your browser to see the result.
-
-You can start editing the page by modifying `app/page.tsx`. The page auto-updates as you edit the file.
-
-This project uses [`next/font`](https://nextjs.org/docs/app/building-your-application/optimizing/fonts) to automatically optimize and load [Geist](https://vercel.com/font), a new font family for Vercel.
-
-## Learn More
-
-To learn more about Next.js, take a look at the following resources:
-
-- [Next.js Documentation](https://nextjs.org/docs) - learn about Next.js features and API.
-- [Learn Next.js](https://nextjs.org/learn) - an interactive Next.js tutorial.
-
-You can check out [the Next.js GitHub repository](https://github.com/vercel/next.js) - your feedback and contributions are welcome!
-
-## Deploy on Vercel
-
-The easiest way to deploy your Next.js app is to use the [Vercel Platform](https://vercel.com/new?utm_medium=default-template&filter=next.js&utm_source=create-next-app&utm_campaign=create-next-app-readme) from the creators of Next.js.
-
-Check out our [Next.js deployment documentation](https://nextjs.org/docs/app/building-your-application/deploying) for more details.

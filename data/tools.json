@@ -1,0 +1,402 @@
+[
+  {
+    "id": 1,
+    "name": "Grammarly",
+    "slug": "grammarly",
+    "category": "Writing",
+    "pricing": "Freemium",
+    "description": "Grammarly enhances your writing with real-time grammar, spelling, and style suggestions across emails, documents, and web apps. Its AI-powered insights help refine tone, clarity, and engagement for professional communication.",
+    "website": "https://grammarly.com",
+    "tags": ["grammar", "editing", "productivity", "writing"]
+  },
+  {
+    "id": 2,
+    "name": "Jasper AI",
+    "slug": "jasper-ai",
+    "category": "Writing",
+    "pricing": "Paid",
+    "description": "Jasper AI generates high-quality blog posts, marketing copy, and social media content using advanced language models. It adapts to your brand voice while speeding up content creation workflows.",
+    "website": "https://jasper.ai",
+    "tags": ["copywriting", "content-generation", "marketing", "seo"]
+  },
+  {
+    "id": 3,
+    "name": "Copy.ai",
+    "slug": "copy-ai",
+    "category": "Writing",
+    "pricing": "Freemium",
+    "description": "Copy.ai crafts persuasive sales copy, ad headlines, and product descriptions in seconds. Users can generate unlimited variations to test and optimize their messaging.",
+    "website": "https://copy.ai",
+    "tags": ["copywriting", "ads", "sales", "automation"]
+  },
+  {
+    "id": 4,
+    "name": "Midjourney",
+    "slug": "midjourney",
+    "category": "Design",
+    "pricing": "Paid",
+    "description": "Midjourney creates stunning AI-generated images from text prompts via Discord integration. Artists and designers use it for concept art, illustrations, and visual ideation.",
+    "website": "https://midjourney.com",
+    "tags": ["image-generation", "art", "discord", "creative"]
+  },
+  {
+    "id": 5,
+    "name": "Canva Magic Studio",
+    "slug": "canva-magic",
+    "category": "Design",
+    "pricing": "Freemium",
+    "description": "Canva's Magic Studio offers AI tools for background removal, text-to-image, and design suggestions. It simplifies graphic creation for non-designers with drag-and-drop ease.",
+    "website": "https://canva.com/magic",
+    "tags": ["graphics", "templates", "editing", "social-media"]
+  },
+  {
+    "id": 6,
+    "name": "GitHub Copilot",
+    "slug": "github-copilot",
+    "category": "Coding",
+    "pricing": "Paid",
+    "description": "GitHub Copilot autocompletes code, suggests functions, and debugs in real-time using OpenAI models. It boosts developer productivity in VS Code and other IDEs.",
+    "website": "https://github.com/features/copilot",
+    "tags": ["code-completion", "ide", "developer", "automation"]
+  },
+  {
+    "id": 7,
+    "name": "Replit Ghostwriter",
+    "slug": "replit-ghostwriter",
+    "category": "Coding",
+    "pricing": "Freemium",
+    "description": "Replit Ghostwriter provides AI-assisted coding with explanations, debugging, and full app generation. It's ideal for learning and rapid prototyping in the browser.",
+    "website": "https://replit.com/ai",
+    "tags": ["coding-assistant", "education", "prototyping", "cloud"]
+  },
+  {
+    "id": 8,
+    "name": "Jira AI",
+    "slug": "jira-ai",
+    "category": "Productivity",
+    "pricing": "Paid",
+    "description": "Jira AI automates issue summarization, task generation, and sprint planning insights. It helps teams streamline workflows and predict project timelines.",
+    "website": "https://jira.atlassian.com/ai",
+    "tags": ["project-management", "agile", "team", "automation"]
+  },
+  {
+    "id": 9,
+    "name": "HubSpot AI",
+    "slug": "hubspot-ai",
+    "category": "Marketing",
+    "pricing": "Freemium",
+    "description": "HubSpot AI generates personalized emails, content ideas, and lead scoring predictions. It integrates seamlessly with CRM for data-driven campaigns.",
+    "website": "https://hubspot.com/ai",
+    "tags": ["crm", "email", "leads", "analytics"]
+  },
+  {
+    "id": 10,
+    "name": "Runway ML",
+    "slug": "runway-ml",
+    "category": "Video",
+    "pricing": "Freemium",
+    "description": "Runway ML enables text-to-video generation, style transfers, and motion tracking. Filmmakers use it for quick visual effects and storyboarding.",
+    "website": "https://runwayml.com",
+    "tags": ["video-generation", "effects", "editing", "motion"]
+  },
+  {
+    "id": 11,
+    "name": "Notion AI",
+    "slug": "notion-ai",
+    "category": "Productivity",
+    "pricing": "Paid",
+    "description": "Notion AI summarizes notes, generates tables, and answers questions from your workspace. It transforms raw ideas into structured documents effortlessly.",
+    "website": "https://notion.so/ai",
+    "tags": ["notes", "organization", "summarization", "workspace"]
+  },
+  {
+    "id": 12,
+    "name": "DALL-E 3",
+    "slug": "dall-e-3",
+    "category": "Design",
+    "pricing": "Paid",
+    "description": "DALL-E 3 by OpenAI generates detailed images from complex text prompts with high fidelity. It's perfect for custom visuals in marketing and creative projects.",
+    "website": "https://openai.com/dall-e-3",
+    "tags": ["image-ai", "creative", "prompting", "openai"]
+  },
+  {
+    "id": 13,
+    "name": "Claude AI",
+    "slug": "claude-ai",
+    "category": "Writing",
+    "pricing": "Freemium",
+    "description": "Claude AI excels in long-form writing, code review, and analytical tasks with a focus on safety. It handles nuanced conversations and document analysis.",
+    "website": "https://claude.ai",
+    "tags": ["chatbot", "analysis", "longform", "anthropic"]
+  },
+  {
+    "id": 14,
+    "name": "Tabnine",
+    "slug": "tabnine",
+    "category": "Coding",
+    "pricing": "Freemium",
+    "description": "Tabnine offers privacy-focused code completion trained on your codebase. It supports multiple languages and integrates with popular IDEs.",
+    "website": "https://tabnine.com",
+    "tags": ["autocomplete", "privacy", "multi-language", "ide"]
+  },
+  {
+    "id": 15,
+    "name": "Synthesia",
+    "slug": "synthesia",
+    "category": "Video",
+    "pricing": "Paid",
+    "description": "Synthesia creates AI avatars that speak your script in multiple languages. It's used for training videos, demos, and personalized marketing.",
+    "website": "https://synthesia.io",
+    "tags": ["avatars", "training", "multilingual", "corporate"]
+  },
+  {
+    "id": 16,
+    "name": "Framer AI",
+    "slug": "framer-ai",
+    "category": "Design",
+    "pricing": "Freemium",
+    "description": "Framer AI generates website layouts and components from text descriptions. Designers prototype interactive sites without coding from scratch.",
+    "website": "https://framer.com/ai",
+    "tags": ["web-design", "prototyping", "no-code", "ui"]
+  },
+  {
+    "id": 17,
+    "name": "Writesonic",
+    "slug": "writesonic",
+    "category": "Writing",
+    "pricing": "Freemium",
+    "description": "Writesonic produces SEO-optimized articles, ads, and chatbot responses quickly. It includes tools for keyword research and plagiarism checks.",
+    "website": "https://writesonic.com",
+    "tags": ["seo", "articles", "chatbots", "ads"]
+  },
+  {
+    "id": 18,
+    "name": "Cursor AI",
+    "slug": "cursor-ai",
+    "category": "Coding",
+    "pricing": "Paid",
+    "description": "Cursor AI is an AI-first code editor that edits, refactors, and debugs entire files. It understands context for faster development cycles.",
+    "website": "https://cursor.sh",
+    "tags": ["code-editor", "refactoring", "debugging", "ai-ide"]
+  },
+  {
+    "id": 19,
+    "name": "Descript Overdub",
+    "slug": "descript-overdub",
+    "category": "Video",
+    "pricing": "Paid",
+    "description": "Descript Overdub lets you edit video by typing text, with AI voice cloning for corrections. Podcasters and creators fix audio seamlessly.",
+    "website": "https://descript.com/overdub",
+    "tags": ["audio-editing", "voice-clone", "podcasting", "transcription"]
+  },
+  {
+    "id": 20,
+    "name": "Zapier AI",
+    "slug": "zapier-ai",
+    "category": "Productivity",
+    "pricing": "Freemium",
+    "description": "Zapier AI builds no-code automations from natural language instructions. It connects apps like Gmail, Slack, and CRMs without scripting.",
+    "website": "https://zapier.com/ai",
+    "tags": ["automation", "no-code", "integrations", "workflows"]
+  },
+  {
+    "id": 21,
+    "name": "Stable Diffusion",
+    "slug": "stable-diffusion",
+    "category": "Design",
+    "pricing": "Free",
+    "description": "Stable Diffusion is an open-source model for generating images from text prompts locally. Users customize it for unique art styles and fine-tuning.",
+    "website": "https://stability.ai/stable-diffusion",
+    "tags": ["open-source", "local-ai", "customization", "images"]
+  },
+  {
+    "id": 22,
+    "name": "ElevenLabs",
+    "slug": "elevenlabs",
+    "category": "Video",
+    "pricing": "Freemium",
+    "description": "ElevenLabs generates hyper-realistic voiceovers from text in any accent. It's popular for audiobooks, games, and video narration.",
+    "website": "https://elevenlabs.io",
+    "tags": ["voice-ai", "narration", "accents", "audio"]
+  },
+  {
+    "id": 23,
+    "name": "Perplexity AI",
+    "slug": "perplexity-ai",
+    "category": "Productivity",
+    "pricing": "Freemium",
+    "description": "Perplexity AI answers questions with cited sources and follow-up capabilities. It acts as a research assistant for quick, accurate insights.",
+    "website": "https://perplexity.ai",
+    "tags": ["search", "research", "citations", "chat"]
+  },
+  {
+    "id": 24,
+    "name": "Codeium",
+    "slug": "codeium",
+    "category": "Coding",
+    "pricing": "Free",
+    "description": "Codeium provides free, fast code autocompletions for 70+ languages. It's enterprise-ready with self-hosting options for privacy.",
+    "website": "https://codeium.com",
+    "tags": ["free-coding", "enterprise", "multi-lang", "autocomplete"]
+  },
+  {
+    "id": 25,
+    "name": "AdCreative.ai",
+    "slug": "adcreative-ai",
+    "category": "Marketing",
+    "pricing": "Paid",
+    "description": "AdCreative.ai generates conversion-optimized ad visuals and copy for platforms like Facebook and Google. It scores creatives based on performance data.",
+    "website": "https://adcreative.ai",
+    "tags": ["ads", "visuals", "optimization", "facebook"]
+  },
+  {
+    "id": 26,
+    "name": "Rytr",
+    "slug": "rytr",
+    "category": "Writing",
+    "pricing": "Freemium",
+    "description": "Rytr assists with emails, blogs, and stories using 40+ use-case templates. It supports multiple tones and languages for versatile writing.",
+    "website": "https://rytr.me",
+    "tags": ["templates", "multi-tone", "emails", "blogs"]
+  },
+  {
+    "id": 27,
+    "name": "Pictory",
+    "slug": "pictory",
+    "category": "Video",
+    "pricing": "Paid",
+    "description": "Pictory turns scripts or articles into engaging videos with stock footage and voiceovers. Marketers create social content without video skills.",
+    "website": "https://pictory.ai",
+    "tags": ["script-to-video", "social", "stock-footage", "easy"]
+  },
+  {
+    "id": 28,
+    "name": "Figma AI",
+    "slug": "figma-ai",
+    "category": "Design",
+    "pricing": "Freemium",
+    "description": "Figma AI suggests design variations, auto-layouts, and prototyping elements. It accelerates UI/UX workflows in collaborative environments.",
+    "website": "https://figma.com/ai",
+    "tags": ["ui-ux", "collaboration", "prototyping", "auto-layout"]
+  },
+  {
+    "id": 29,
+    "name": "Amazon Q",
+    "slug": "amazon-q",
+    "category": "Coding",
+    "pricing": "Paid",
+    "description": "Amazon Q assists developers with code generation, optimization, and AWS-specific queries. It integrates into IDEs for cloud-native development.",
+    "website": "https://aws.amazon.com/q",
+    "tags": ["aws", "cloud-coding", "optimization", "enterprise"]
+  },
+  {
+    "id": 30,
+    "name": "ClickUp AI",
+    "slug": "clickup-ai",
+    "category": "Productivity",
+    "pricing": "Paid",
+    "description": "ClickUp AI automates task writing, summaries, and role-specific insights for teams. It enhances project management with smart suggestions.",
+    "website": "https://clickup.com/ai",
+    "tags": ["tasks", "teams", "summaries", "pm"]
+  },
+  {
+    "id": 31,
+    "name": "SurgeShark",
+    "slug": "surgeshark",
+    "category": "Marketing",
+    "pricing": "Freemium",
+    "description": "SurgeShark analyzes ad performance and generates optimized campaigns. It predicts trends for better ROI on social platforms.",
+    "website": "https://surgeshark.com",
+    "tags": ["ads-analytics", "roi", "social", "trends"]
+  },
+  {
+    "id": 32,
+    "name": "Lex",
+    "slug": "lex-ai",
+    "category": "Writing",
+    "pricing": "Freemium",
+    "description": "Lex focuses on clean, distraction-free AI writing for long documents. It emphasizes factual accuracy and structured outlines.",
+    "website": "https://lex.page",
+    "tags": ["longform", "outlines", "factual", "focus"]
+  },
+  {
+    "id": 33,
+    "name": "Blackbox AI",
+    "slug": "blackbox-ai",
+    "category": "Coding",
+    "pricing": "Free",
+    "description": "Blackbox AI searches code snippets and explains solutions instantly. Developers query GitHub-like results without leaving their editor.",
+    "website": "https://blackbox.ai",
+    "tags": ["code-search", "snippets", "explanations", "github"]
+  },
+  {
+    "id": 34,
+    "name": "VEED AI",
+    "slug": "veed-ai",
+    "category": "Video",
+    "pricing": "Freemium",
+    "description": "VEED AI auto-edits videos with captions, effects, and music suggestions. It's browser-based for quick social media clips.",
+    "website": "https://veed.io/ai",
+    "tags": ["auto-edit", "captions", "social", "browser"]
+  },
+  {
+    "id": 35,
+    "name": "Uizard",
+    "slug": "uizard",
+    "category": "Design",
+    "pricing": "Paid",
+    "description": "Uizard converts sketches or screenshots into editable UI prototypes using AI. Product designers iterate designs rapidly.",
+    "website": "https://uizard.io",
+    "tags": ["sketch-to-ui", "prototypes", "wireframes", "design"]
+  },
+  {
+    "id": 36,
+    "name": "Mem.ai",
+    "slug": "mem-ai",
+    "category": "Productivity",
+    "pricing": "Freemium",
+    "description": "Mem.ai organizes notes with AI search, tagging, and daily briefs. It connects ideas across your knowledge base automatically.",
+    "website": "https://mem.ai",
+    "tags": ["notes-ai", "search", "tagging", "knowledge"]
+  },
+  {
+    "id": 37,
+    "name": "Anyword",
+    "slug": "anyword",
+    "category": "Marketing",
+    "pricing": "Paid",
+    "description": "Anyword predicts copy performance and generates high-converting text. It uses data-driven scoring for emails and ads.",
+    "website": "https://anyword.com",
+    "tags": ["predictive", "copy-score", "emails", "conversions"]
+  },
+  {
+    "id": 38,
+    "name": "Sourcegraph Cody",
+    "slug": "sourcegraph-cody",
+    "category": "Coding",
+    "pricing": "Freemium",
+    "description": "Sourcegraph Cody understands entire codebases for contextual edits and fixes. It excels in large repo navigation and refactoring.",
+    "website": "https://sourcegraph.com/cody",
+    "tags": ["codebase", "context", "refactor", "large-repos"]
+  },
+  {
+    "id": 39,
+    "name": "Luma AI",
+    "slug": "luma-ai",
+    "category": "Video",
+    "pricing": "Freemium",
+    "description": "Luma AI generates 3D models and dream-like videos from images or text. Creators build immersive content for AR/VR.",
+    "website": "https://luma.ai",
+    "tags": ["3d-generation", "video-dreams", "ar-vr", "immersive"]
+  },
+  {
+    "id": 40,
+    "name": "Arc Search",
+    "slug": "arc-search",
+    "category": "Productivity",
+    "pricing": "Free",
+    "description": "Arc Search delivers AI-curated web results in a clean interface without ads. It summarizes pages for faster browsing and research.",
+    "website": "https://arc.net/search",
+    "tags": ["web-search", "summaries", "ad-free", "browser"]
+  }
+]
