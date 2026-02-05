@@ -1,6 +1,6 @@
 [
   {
-    "id": 1,
+    "id": "grammarly",
     "name": "Grammarly",
     "slug": "grammarly",
     "category": "Writing",
@@ -10,7 +10,7 @@
     "tags": ["grammar", "editing", "productivity", "writing"]
   },
   {
-    "id": 2,
+    "id": "jasper-ai",
     "name": "Jasper AI",
     "slug": "jasper-ai",
     "category": "Writing",
@@ -20,7 +20,7 @@
     "tags": ["copywriting", "content-generation", "marketing", "seo"]
   },
   {
-    "id": 3,
+    "id": "copy-ai",
     "name": "Copy.ai",
     "slug": "copy-ai",
     "category": "Writing",
@@ -30,7 +30,7 @@
     "tags": ["copywriting", "ads", "sales", "automation"]
   },
   {
-    "id": 4,
+    "id": "midjourney",
     "name": "Midjourney",
     "slug": "midjourney",
     "category": "Design",
@@ -40,7 +40,7 @@
     "tags": ["image-generation", "art", "discord", "creative"]
   },
   {
-    "id": 5,
+    "id": "canva-magic",
     "name": "Canva Magic Studio",
     "slug": "canva-magic",
     "category": "Design",
@@ -50,7 +50,7 @@
     "tags": ["graphics", "templates", "editing", "social-media"]
   },
   {
-    "id": 6,
+    "id": "github-copilot",
     "name": "GitHub Copilot",
     "slug": "github-copilot",
     "category": "Coding",
@@ -60,7 +60,7 @@
     "tags": ["code-completion", "ide", "developer", "automation"]
   },
   {
-    "id": 7,
+    "id": "replit-ghostwriter",
     "name": "Replit Ghostwriter",
     "slug": "replit-ghostwriter",
     "category": "Coding",
@@ -70,7 +70,7 @@
     "tags": ["coding-assistant", "education", "prototyping", "cloud"]
   },
   {
-    "id": 8,
+    "id": "jira-ai",
     "name": "Jira AI",
     "slug": "jira-ai",
     "category": "Productivity",
@@ -80,7 +80,7 @@
     "tags": ["project-management", "agile", "team", "automation"]
   },
   {
-    "id": 9,
+    "id": "hubspot-ai",
     "name": "HubSpot AI",
     "slug": "hubspot-ai",
     "category": "Marketing",
@@ -90,7 +90,7 @@
     "tags": ["crm", "email", "leads", "analytics"]
   },
   {
-    "id": 10,
+    "id": "runway-ml",
     "name": "Runway ML",
     "slug": "runway-ml",
     "category": "Video",
@@ -100,7 +100,7 @@
     "tags": ["video-generation", "effects", "editing", "motion"]
   },
   {
-    "id": 11,
+    "id":"notion-ai",
     "name": "Notion AI",
     "slug": "notion-ai",
     "category": "Productivity",
@@ -110,7 +110,7 @@
     "tags": ["notes", "organization", "summarization", "workspace"]
   },
   {
-    "id": 12,
+    "id": "dall-e-3",
     "name": "DALL-E 3",
     "slug": "dall-e-3",
     "category": "Design",
@@ -120,7 +120,7 @@
     "tags": ["image-ai", "creative", "prompting", "openai"]
   },
   {
-    "id": 13,
+    "id": "claude-ai",
     "name": "Claude AI",
     "slug": "claude-ai",
     "category": "Writing",
@@ -130,7 +130,7 @@
     "tags": ["chatbot", "analysis", "longform", "anthropic"]
   },
   {
-    "id": 14,
+    "id": "tabnine",
     "name": "Tabnine",
     "slug": "tabnine",
     "category": "Coding",
@@ -140,7 +140,7 @@
     "tags": ["autocomplete", "privacy", "multi-language", "ide"]
   },
   {
-    "id": 15,
+    "id": "synthesia",
     "name": "Synthesia",
     "slug": "synthesia",
     "category": "Video",
@@ -150,7 +150,7 @@
     "tags": ["avatars", "training", "multilingual", "corporate"]
   },
   {
-    "id": 16,
+    "id": "framer-ai",
     "name": "Framer AI",
     "slug": "framer-ai",
     "category": "Design",
@@ -160,7 +160,7 @@
     "tags": ["web-design", "prototyping", "no-code", "ui"]
   },
   {
-    "id": 17,
+    "id": "writesonic",
     "name": "Writesonic",
     "slug": "writesonic",
     "category": "Writing",
@@ -170,7 +170,7 @@
     "tags": ["seo", "articles", "chatbots", "ads"]
   },
   {
-    "id": 18,
+    "id": "cursor-ai",
     "name": "Cursor AI",
     "slug": "cursor-ai",
     "category": "Coding",
@@ -180,7 +180,7 @@
     "tags": ["code-editor", "refactoring", "debugging", "ai-ide"]
   },
   {
-    "id": 19,
+    "id": "descript-overdub",
     "name": "Descript Overdub",
     "slug": "descript-overdub",
     "category": "Video",
@@ -190,7 +190,7 @@
     "tags": ["audio-editing", "voice-clone", "podcasting", "transcription"]
   },
   {
-    "id": 20,
+    "id": "zapier-ai",
     "name": "Zapier AI",
     "slug": "zapier-ai",
     "category": "Productivity",
@@ -200,7 +200,7 @@
     "tags": ["automation", "no-code", "integrations", "workflows"]
   },
   {
-    "id": 21,
+    "id": "stable-diffusion",
     "name": "Stable Diffusion",
     "slug": "stable-diffusion",
     "category": "Design",
@@ -210,7 +210,7 @@
     "tags": ["open-source", "local-ai", "customization", "images"]
   },
   {
-    "id": 22,
+    "id": "elevenlabs",
     "name": "ElevenLabs",
     "slug": "elevenlabs",
     "category": "Video",
@@ -220,7 +220,7 @@
     "tags": ["voice-ai", "narration", "accents", "audio"]
   },
   {
-    "id": 23,
+    "id": "perplexity-ai",
     "name": "Perplexity AI",
     "slug": "perplexity-ai",
     "category": "Productivity",
@@ -230,7 +230,7 @@
     "tags": ["search", "research", "citations", "chat"]
   },
   {
-    "id": 24,
+    "id": "codeium",
     "name": "Codeium",
     "slug": "codeium",
     "category": "Coding",
@@ -240,7 +240,7 @@
     "tags": ["free-coding", "enterprise", "multi-lang", "autocomplete"]
   },
   {
-    "id": 25,
+    "id": "adcreative-ai",
     "name": "AdCreative.ai",
     "slug": "adcreative-ai",
     "category": "Marketing",
@@ -250,7 +250,7 @@
     "tags": ["ads", "visuals", "optimization", "facebook"]
   },
   {
-    "id": 26,
+    "id": "rytr",
     "name": "Rytr",
     "slug": "rytr",
     "category": "Writing",
@@ -260,7 +260,7 @@
     "tags": ["templates", "multi-tone", "emails", "blogs"]
   },
   {
-    "id": 27,
+    "id": "pictory",
     "name": "Pictory",
     "slug": "pictory",
     "category": "Video",
@@ -270,7 +270,7 @@
     "tags": ["script-to-video", "social", "stock-footage", "easy"]
   },
   {
-    "id": 28,
+    "id": "figma-ai",
     "name": "Figma AI",
     "slug": "figma-ai",
     "category": "Design",
@@ -280,7 +280,7 @@
     "tags": ["ui-ux", "collaboration", "prototyping", "auto-layout"]
   },
   {
-    "id": 29,
+    "id":  "amazon-q",
     "name": "Amazon Q",
     "slug": "amazon-q",
     "category": "Coding",
@@ -290,7 +290,7 @@
     "tags": ["aws", "cloud-coding", "optimization", "enterprise"]
   },
   {
-    "id": 30,
+    "id": "clickup-ai",
     "name": "ClickUp AI",
     "slug": "clickup-ai",
     "category": "Productivity",
@@ -300,7 +300,7 @@
     "tags": ["tasks", "teams", "summaries", "pm"]
   },
   {
-    "id": 31,
+    "id": "surgeshark",
     "name": "SurgeShark",
     "slug": "surgeshark",
     "category": "Marketing",
@@ -310,7 +310,7 @@
     "tags": ["ads-analytics", "roi", "social", "trends"]
   },
   {
-    "id": 32,
+    "id": "lex-ai",
     "name": "Lex",
     "slug": "lex-ai",
     "category": "Writing",
@@ -320,7 +320,7 @@
     "tags": ["longform", "outlines", "factual", "focus"]
   },
   {
-    "id": 33,
+    "id": "blackbox-ai",
     "name": "Blackbox AI",
     "slug": "blackbox-ai",
     "category": "Coding",
@@ -330,7 +330,7 @@
     "tags": ["code-search", "snippets", "explanations", "github"]
   },
   {
-    "id": 34,
+    "id":  "veed-ai",
     "name": "VEED AI",
     "slug": "veed-ai",
     "category": "Video",
@@ -340,7 +340,7 @@
     "tags": ["auto-edit", "captions", "social", "browser"]
   },
   {
-    "id": 35,
+    "id": "uizard",
     "name": "Uizard",
     "slug": "uizard",
     "category": "Design",
@@ -350,7 +350,7 @@
     "tags": ["sketch-to-ui", "prototypes", "wireframes", "design"]
   },
   {
-    "id": 36,
+    "id": "mem-ai",
     "name": "Mem.ai",
     "slug": "mem-ai",
     "category": "Productivity",
@@ -360,7 +360,7 @@
     "tags": ["notes-ai", "search", "tagging", "knowledge"]
   },
   {
-    "id": 37,
+    "id": "anyword",
     "name": "Anyword",
     "slug": "anyword",
     "category": "Marketing",
@@ -370,7 +370,7 @@
     "tags": ["predictive", "copy-score", "emails", "conversions"]
   },
   {
-    "id": 38,
+    "id": "sourcegraph-cody",
     "name": "Sourcegraph Cody",
     "slug": "sourcegraph-cody",
     "category": "Coding",
@@ -380,7 +380,7 @@
     "tags": ["codebase", "context", "refactor", "large-repos"]
   },
   {
-    "id": 39,
+    "id": "luma-ai",
     "name": "Luma AI",
     "slug": "luma-ai",
     "category": "Video",
@@ -390,7 +390,7 @@
     "tags": ["3d-generation", "video-dreams", "ar-vr", "immersive"]
   },
   {
-    "id": 40,
+    "id": "arc-search",
     "name": "Arc Search",
     "slug": "arc-search",
     "category": "Productivity",

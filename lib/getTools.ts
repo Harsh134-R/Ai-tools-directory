@@ -12,9 +12,9 @@ export type Tool = {
 };
 
 export function getAllTools(): Tool[] {
-  return tools as Tool[];
+  return tools;
 }
 
 export function getToolBySlug(slug: string): Tool | undefined {
-  return getAllTools().find((tool) => tool.slug === slug);
+  return tools.find((tool) => tool.slug === slug);
 }
