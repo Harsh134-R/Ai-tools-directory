@@ -6,8 +6,7 @@ The project showcases programmatic page generation, static site generation, filt
 ---
 
 ## 🚀 Live Demo
-https://your-project.vercel.app
-
+https://ai-tools-directory-97xb8gzg4-harshs-projects-d45962b0.vercel.app/
 ---
 
 ## 📂 Dataset
@@ -72,7 +71,7 @@ No backend or database is used.
 AI tools were intentionally used to speed up development:
 
 ### Example prompts:
-1. _"Generate a JSON dataset of 30 AI tools with categories, pricing, and descriptions."_
+1. _"Generate a JSON dataset of 40 AI tools with categories, pricing, and descriptions."_
 2. _"Create a clean Tailwind CSS card layout for a SaaS directory."_
 3. _"Refactor Next.js App Router pages for static generation and SEO."_
 
